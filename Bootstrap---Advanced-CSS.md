@@ -1,0 +1,5 @@
+Both the Bootstrap and Advanced CSS -assignments are on the same files since they are related to the same website that we had to build. 
+
+The Bootstrap assignment was to create a website using Bootstrap components, that consists of at least three pages that have different layouts. The topic of the site could be about anything, so I decided to do it about my favorite band BTS. In the end the website consists of the front page, a page briefly introducing the members of the band and a page that lists their discography. Out of the Bootstrap components I used accordion, buttons, carousel and navbar.
+
+The Advanced CSS assignment was to further improve the site we had created for the Bootstrap assignment. We were to use different kinds of CSS selectors, of which I used square and angle brackets. We got to decide whether to use LESS or SASS, of which I decided on SASS since we were practicing using it during a lecture. We were to use at least one of the following: variables, mixins and operations, and I ended up using them all.
